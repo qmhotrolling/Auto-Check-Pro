@@ -1,0 +1,8 @@
+{
+  "name": "Auto Check QM-RZ",
+  "description": "Pengecek format dan kesalahan ejaan otomatis real-time untuk laporan Quality Management - RSS Hot Rolling",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

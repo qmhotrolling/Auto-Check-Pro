@@ -1,0 +1,11 @@
+{
+	"appId": "com.qm.autocheckqmrz",
+	"appName": "Auto Check Pro - QM-RSS",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Auto Check Pro - QM-RSS</string>
+    <string name="title_activity_main">Auto Check Pro - QM-RSS</string>
+    <string name="package_name">com.qm.autocheckqmrz</string>
+    <string name="custom_url_scheme">com.qm.autocheckqmrz</string>
+</resources>

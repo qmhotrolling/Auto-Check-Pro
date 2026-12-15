@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "short_name": "QM-RSS",
+  "name": "Auto Check Pro - QM-RSS",
+  "description": "Pemeriksaan format dan ejaan real-time untuk laporan Quality Management - Hot Rolling RSS",
+  "icons": [
+    {
+      "src": "/app_logo_192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/app_logo_512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/app_logo_maskable_512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "display": "standalone",
+  "orientation": "portrait"
+}
